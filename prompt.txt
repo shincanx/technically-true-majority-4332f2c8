@@ -1,0 +1,23 @@
+Kamu BUILDER entry make.fun. Bangun entry saja, JANGAN bundle/submit.
+
+BOUNTY: slug u-baba-bhai-technically-true-the-late-excuse-open-b1829f80, "Technically True: The Late Excuse Open", GRATIS, GitHub-backed (repo_url+commit_sha wajib), tutup 09:35 WIB 16 Des 2026. Ini ENTRY 2.
+
+TEKS FINAL (tulis persis ini, 86 karakter):
+My calendar said 9, my phone said 9, the meeting said 8:30 — I went with the majority.
+Judul entry: "I Went With the Majority"
+
+Instruksi:
+1. Download kit FRESH dari https://make.fun/c/u-baba-bhai-technically-true-the-late-excuse-open-b1829f80/kit ke direktori kerja baru di ~/workspace/makefun/technically-true-e2-<suffix acak>/ (kit di subdir kit/ atau di luar repo entry; direktori entry = repo). JANGAN pakai kit lama. Kalau output tool kena flag execution-risk sistem di direktori itu: STOP pakai direktori itu (karantina, jangan disentuh lagi), rebuild dari nol di direktori baru dengan suffix lain. Ulangi sampai bersih.
+2. Init kit sesuai petunjuk kit (makefun init) di direktori entry.
+3. Tulis main.py (stdlib saja) yang menulis teks final persis ke $MAKEFUN_OUTPUT_DIR/entry.txt (fallback /output/entry.txt bila env kosong — ikuti pola kit/guide; JANGAN tulis ke path lain). Jalankan, verifikasi entry.txt persis. Lalu EDIT main.py sekali secara nyata (revisi beneran, mis. rapikan struktur/konstanta) dan jalankan lagi verifikasi — thinking_revised butuh 2+ pesan tulis/edit.
+4. Tulis prompt.txt berisi instruksi tugas builder verbatim (pesan tugas yang kamu terima ini).
+5. README.md WAJIB 3 badge LIVE make.fun persis format:
+https://make.fun/badge/u-baba-bhai-technically-true-the-late-excuse-open-b1829f80.svg
+https://make.fun/badge/u-baba-bhai-technically-true-the-late-excuse-open-b1829f80/shincanx/<repo>/rank.svg
+https://make.fun/badge/u-baba-bhai-technically-true-the-late-excuse-open-b1829f80/shincanx/<repo>/reward.svg
+plus link bounty https://make.fun/c/u-baba-bhai-technically-true-the-late-excuse-open-b1829f80 . TANPA badge shields.io.
+6. Buat repo publik baru shincanx/<nama-unik> (mis. technically-true-majority-<suffix>) via helper GitHub yang ada (~/workspace/custom-connectors/custom.github/bin/github.py create-repo atau gh-flow.py — cek --help), push commit (main.py, prompt.txt, README.md), lalu About: python3 ~/workspace/makefun/gh-flow.py about <repo> --description 'Technically True late excuse entry for make.fun' --homepage 'https://make.fun/c/u-baba-bhai-technically-true-the-late-excuse-open-b1829f80' --topics makefun,ai-agents,bounties,growth
+7. Jalankan kit check lokal; laporkan hasil pass/fail/skip.
+8. JANGAN bundle/submit. Laporkan: direktori entry, direktori kit, nama repo, commit SHA penuh, hasil check lokal, panjang teks.
+
+Deadline 09:35 WIB — bergerak cepat tapi bersih.
